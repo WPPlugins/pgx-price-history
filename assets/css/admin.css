@@ -1,0 +1,154 @@
+.pgxprh-onboarding {
+	max-width: 860px;
+	margin: 32px auto;
+}
+
+.pgxprh-onboarding__header {
+	text-align: center;
+	margin-bottom: 28px;
+}
+
+.pgxprh-onboarding__header .dashicons {
+	width: 54px;
+	height: 54px;
+	font-size: 54px;
+	color: #3858e9;
+}
+
+.pgxprh-onboarding__header h1 {
+	font-size: 32px;
+	line-height: 1.2;
+	margin: 10px 0 8px;
+}
+
+.pgxprh-onboarding__header p {
+	font-size: 15px;
+	color: #50575e;
+}
+
+.pgxprh-steps {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 12px;
+	list-style: none;
+	margin: 0 0 20px;
+	padding: 0;
+}
+
+.pgxprh-steps li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: #646970;
+	font-weight: 600;
+}
+
+.pgxprh-steps span {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border: 2px solid #c3c4c7;
+	border-radius: 50%;
+	background: #fff;
+}
+
+.pgxprh-steps .is-active,
+.pgxprh-steps .is-complete {
+	color: #1d2327;
+}
+
+.pgxprh-steps .is-active span,
+.pgxprh-steps .is-complete span {
+	border-color: #3858e9;
+	background: #3858e9;
+	color: #fff;
+}
+
+.pgxprh-onboarding__card {
+	padding: 28px 32px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pgxprh-onboarding__card h2 {
+	font-size: 22px;
+	margin: 0 0 8px;
+}
+
+.pgxprh-field {
+	display: grid;
+	gap: 8px;
+	margin: 22px 0;
+}
+
+.pgxprh-field > input[type="text"],
+.pgxprh-field > input[type="email"],
+.pgxprh-field > select {
+	width: 100%;
+	max-width: 560px;
+}
+
+.pgxprh-field > label {
+	margin-right: 20px;
+}
+
+.pgxprh-check {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 14px;
+	margin: 12px 0;
+	border: 1px solid #dcdcde;
+	border-radius: 5px;
+}
+
+.pgxprh-check input {
+	margin-top: 2px;
+}
+
+.pgxprh-check span,
+.pgxprh-check small {
+	display: block;
+}
+
+.pgxprh-check small {
+	margin-top: 4px;
+	color: #646970;
+}
+
+.pgxprh-onboarding__actions {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 28px;
+	padding-top: 20px;
+	border-top: 1px solid #dcdcde;
+}
+
+.pgxprh-onboarding__skip {
+	text-align: center;
+	margin-top: 16px;
+}
+
+@media (max-width: 782px) {
+	.pgxprh-onboarding {
+		margin: 20px 10px;
+	}
+
+	.pgxprh-onboarding__card {
+		padding: 20px;
+	}
+
+	.pgxprh-steps li {
+		font-size: 0;
+		justify-content: center;
+	}
+
+	.pgxprh-steps span {
+		font-size: 13px;
+	}
+}

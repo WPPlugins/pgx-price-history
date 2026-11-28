@@ -1,0 +1,864 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR PGX Consulting Obrt za usluge
+# This file is distributed under the same license as the PGX Price History package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PGX Price History 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-10 10:43+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/class-compliancemonitor.php:125
+msgid "PGX Price History test alert"
+msgstr ""
+
+#: src/class-compliancemonitor.php:126
+msgid ""
+"PGX Price History email alerts are configured correctly.\n"
+"\n"
+"This is a test only; no compliance issue was reported."
+msgstr ""
+
+#. translators: %s: website name.
+#: src/class-compliancemonitor.php:175
+#, php-format
+msgid "[PGX Price History] Compliance issues resolved — %s"
+msgstr ""
+
+#. translators: %s: website name.
+#: src/class-compliancemonitor.php:178
+#, php-format
+msgid "[PGX Price History] Catalog attention required — %s"
+msgstr ""
+
+#: src/class-compliancemonitor.php:185
+msgid ""
+"PGX Price History completed its daily catalog check. The previously reported "
+"important issues are now resolved.\n"
+"\n"
+"Open WooCommerce > PGX Price History for the current evidence dashboard."
+msgstr ""
+
+#: src/class-compliancemonitor.php:189
+msgid "PGX Price History found catalog items that need attention:"
+msgstr ""
+
+#. translators: %d: number of sale items without complete evidence.
+#: src/class-compliancemonitor.php:192
+#, php-format
+msgid "Sale items without complete evidence: %d"
+msgstr ""
+
+#. translators: %d: number of catalog items missing prices.
+#: src/class-compliancemonitor.php:194
+#, php-format
+msgid "Catalog items missing a price: %d"
+msgstr ""
+
+#. translators: %d: number of catalog items missing SKUs.
+#: src/class-compliancemonitor.php:196
+#, php-format
+msgid "Catalog items missing an SKU: %d"
+msgstr ""
+
+#: src/class-compliancemonitor.php:197
+msgid "The most recent price-list export attempt failed."
+msgstr ""
+
+#: src/class-compliancemonitor.php:197
+msgid "The most recent price-list export completed."
+msgstr ""
+
+#: src/class-compliancemonitor.php:202
+msgid "Examples:"
+msgstr ""
+
+#: src/class-compliancemonitor.php:209
+msgid ""
+"Open WooCommerce > PGX Price History to review the dashboard and download the "
+"compliance report."
+msgstr ""
+
+#: src/class-exporter.php:84
+msgid "No published price lists are available yet."
+msgstr ""
+
+#: src/class-exporter.php:91
+msgid "Published"
+msgstr ""
+
+#: src/class-exporter.php:91
+msgid "Format"
+msgstr ""
+
+#: src/class-exporter.php:91
+msgid "Products"
+msgstr ""
+
+#: src/class-exporter.php:91 src/class-exporter.php:98
+msgid "Download"
+msgstr ""
+
+#: src/class-exporter.php:175 src/class-productfields.php:58
+msgid "piece"
+msgstr ""
+
+#: src/class-plugin.php:80 src/class-settings.php:140
+msgid "Settings"
+msgstr ""
+
+#: src/class-plugin.php:81
+msgid "Setup wizard"
+msgstr ""
+
+#: src/class-plugin.php:109
+msgid "PGX Price History requires WooCommerce to be installed and active."
+msgstr ""
+
+#: src/class-pricedisplay.php:99 src/class-settings.php:172
+#: src/class-settings.php:293
+msgid "Lowest price in the previous {days} days"
+msgstr ""
+
+#: src/class-pricedisplay.php:110 src/class-productfields.php:29
+#: src/class-productfields.php:115 src/class-settings.php:176
+#: src/class-settings.php:294
+msgid "Reference price"
+msgstr ""
+
+#: src/class-productfields.php:30
+msgid "The legally required base or anchor price, where applicable."
+msgstr ""
+
+#: src/class-productfields.php:41 src/class-productfields.php:126
+msgid "Reference date"
+msgstr ""
+
+#: src/class-productfields.php:42
+msgid "Date associated with the reference price."
+msgstr ""
+
+#: src/class-productfields.php:57
+msgid "Unit of measure"
+msgstr ""
+
+#: src/class-productfields.php:59
+msgid "Used in the public machine-readable price list."
+msgstr ""
+
+#: src/class-productfields.php:67
+msgid "Unit price"
+msgstr ""
+
+#: src/class-productfields.php:68
+msgid "Optional price per unit when it differs from the product price."
+msgstr ""
+
+#: src/class-productfields.php:77
+msgid "Promotion type"
+msgstr ""
+
+#: src/class-productfields.php:79
+msgid "Not specified"
+msgstr ""
+
+#: src/class-productfields.php:80 src/class-settings.php:775
+msgid "Sale"
+msgstr ""
+
+#: src/class-productfields.php:81
+msgid "Clearance"
+msgstr ""
+
+#: src/class-productfields.php:82
+msgid "Promotion"
+msgstr ""
+
+#: src/class-productfields.php:83
+msgid "Introductory offer"
+msgstr ""
+
+#: src/class-settings.php:67 src/class-settings.php:68
+#: src/class-settings.php:124
+msgid "PGX Price History"
+msgstr ""
+
+#: src/class-settings.php:75 src/class-settings.php:76
+msgid "PGX Price History setup"
+msgstr ""
+
+#: src/class-settings.php:102
+msgid "Finish setting up PGX Price History"
+msgstr ""
+
+#: src/class-settings.php:103
+msgid ""
+"Confirm your store country, customer disclosures, exports, and optional "
+"alerts in the guided setup."
+msgstr ""
+
+#: src/class-settings.php:105
+msgid "Start guided setup"
+msgstr ""
+
+#: src/class-settings.php:106
+msgid "Not now"
+msgstr ""
+
+#: src/class-settings.php:125
+msgid ""
+"Price history, customer disclosures, and public machine-readable price lists "
+"for WooCommerce."
+msgstr ""
+
+#: src/class-settings.php:130
+msgid "Compliance status"
+msgstr ""
+
+#: src/class-settings.php:143
+msgid "Interface language"
+msgstr ""
+
+#: src/class-settings.php:144
+msgid ""
+"PGX Price History follows the WordPress site and administrator language "
+"automatically. Translation files can be added for any locale."
+msgstr ""
+
+#: src/class-settings.php:147 src/class-settings.php:278
+msgid "Store country"
+msgstr ""
+
+#: src/class-settings.php:152
+msgid "Uses the complete WooCommerce country list."
+msgstr ""
+
+#: src/class-settings.php:155
+msgid "Price-rule preset"
+msgstr ""
+
+#: src/class-settings.php:156
+msgid ""
+"The preset assists configuration only. Local legal review remains necessary."
+msgstr ""
+
+#: src/class-settings.php:159
+msgid "Price-history window"
+msgstr ""
+
+#: src/class-settings.php:160 src/class-settings.php:188
+#: src/class-settings.php:286 src/class-settings.php:986
+msgid "days"
+msgstr ""
+
+#: src/class-settings.php:163
+msgid "Default reference date"
+msgstr ""
+
+#: src/class-settings.php:167
+msgid "Display locations"
+msgstr ""
+
+#: src/class-settings.php:168 src/class-settings.php:291
+msgid "Product pages"
+msgstr ""
+
+#: src/class-settings.php:168 src/class-settings.php:292
+msgid "Shop and category cards"
+msgstr ""
+
+#: src/class-settings.php:171
+msgid "Lowest-price label"
+msgstr ""
+
+#: src/class-settings.php:172
+msgid ""
+"Optional customer-facing translation. Keep {days} where the number should "
+"appear."
+msgstr ""
+
+#: src/class-settings.php:175
+msgid "Reference-price label"
+msgstr ""
+
+#: src/class-settings.php:176
+msgid "Optional customer-facing translation."
+msgstr ""
+
+#: src/class-settings.php:179
+msgid "Export formats"
+msgstr ""
+
+#: src/class-settings.php:183 src/class-settings.php:299
+msgid "Daily export time"
+msgstr ""
+
+#: src/class-settings.php:187
+msgid "Archive retention"
+msgstr ""
+
+#: src/class-settings.php:191
+msgid "Automatic compliance alerts"
+msgstr ""
+
+#: src/class-settings.php:192
+msgid "Email me when important catalog issues change"
+msgstr ""
+
+#: src/class-settings.php:192
+msgid ""
+"Checks run after the daily catalog snapshot. Repeated unchanged warnings are "
+"suppressed."
+msgstr ""
+
+#: src/class-settings.php:195 src/class-settings.php:301
+msgid "Alert recipient"
+msgstr ""
+
+#: src/class-settings.php:199
+msgid "Uninstall behavior"
+msgstr ""
+
+#: src/class-settings.php:200
+msgid "Keep history and settings when the plugin is deleted"
+msgstr ""
+
+#: src/class-settings.php:203
+msgid "Save settings"
+msgstr ""
+
+#: src/class-settings.php:207
+msgid "Price-list publishing"
+msgstr ""
+
+#: src/class-settings.php:208
+msgid ""
+"Use [priceproof_price_lists] on a public page to display the downloadable "
+"archive."
+msgstr ""
+
+#: src/class-settings.php:212
+msgid "Generate files now"
+msgstr ""
+
+#: src/class-settings.php:215
+msgid "Bulk evidence import"
+msgstr ""
+
+#: src/class-settings.php:216
+msgid ""
+"Upload a UTF-8 CSV. Reference columns are sku, reference_price, "
+"reference_date. Optional verified-history columns are effective_price, "
+"effective_from, regular_price, sale_price. Historical rows are appended and "
+"never overwrite existing evidence."
+msgstr ""
+
+#: src/class-settings.php:221
+msgid "Import evidence"
+msgstr ""
+
+#: src/class-settings.php:225
+msgid "Product evidence audit"
+msgstr ""
+
+#: src/class-settings.php:226
+msgid ""
+"Enter a product ID, variation ID, or exact SKU to inspect its immutable "
+"price timeline and history coverage."
+msgstr ""
+
+#: src/class-settings.php:230
+msgid "Product ID or SKU"
+msgstr ""
+
+#: src/class-settings.php:231
+msgid "View evidence"
+msgstr ""
+
+#: src/class-settings.php:236
+msgid "System information"
+msgstr ""
+
+#: src/class-settings.php:237
+msgid ""
+"Use this privacy-safe report when requesting support. It excludes passwords, "
+"license keys, customer data, and the alert email address."
+msgstr ""
+
+#: src/class-settings.php:238
+msgid "PGX Price History system information"
+msgstr ""
+
+#: src/class-settings.php:242
+msgid "Download system report"
+msgstr ""
+
+#: src/class-settings.php:261
+msgid "Set up PGX Price History"
+msgstr ""
+
+#: src/class-settings.php:262
+msgid ""
+"Configure the essential evidence and disclosure settings in three short "
+"steps."
+msgstr ""
+
+#: src/class-settings.php:264
+msgid "Setup progress"
+msgstr ""
+
+#: src/class-settings.php:265
+msgid "Rules"
+msgstr ""
+
+#: src/class-settings.php:266
+msgid "Storefront"
+msgstr ""
+
+#: src/class-settings.php:267
+msgid "Evidence and alerts"
+msgstr ""
+
+#: src/class-settings.php:276
+msgid "Choose the evidence rules"
+msgstr ""
+
+#: src/class-settings.php:277
+msgid ""
+"Your country selects a sensible configuration preset. It does not replace "
+"local legal review."
+msgstr ""
+
+#: src/class-settings.php:285
+msgid "Evidence window"
+msgstr ""
+
+#: src/class-settings.php:289
+msgid "Choose what customers see"
+msgstr ""
+
+#: src/class-settings.php:290
+msgid ""
+"PGX Price History can show proven price information on product pages and catalog "
+"cards."
+msgstr ""
+
+#: src/class-settings.php:291
+msgid "Show evidence beside the main product price."
+msgstr ""
+
+#: src/class-settings.php:292
+msgid "Show compact evidence beneath catalog prices."
+msgstr ""
+
+#: src/class-settings.php:293
+msgid "Optional translated lowest-price label"
+msgstr ""
+
+#: src/class-settings.php:294
+msgid "Optional translated reference-price label"
+msgstr ""
+
+#: src/class-settings.php:296
+msgid "Finish evidence publishing and alerts"
+msgstr ""
+
+#: src/class-settings.php:297
+msgid ""
+"Daily exports create a downloadable record. Alerts notify you only when "
+"important issue counts change."
+msgstr ""
+
+#: src/class-settings.php:298
+msgid "Public export formats"
+msgstr ""
+
+#: src/class-settings.php:300
+msgid "Enable change-based email alerts"
+msgstr ""
+
+#: src/class-settings.php:300
+msgid "Unchanged warnings are not sent repeatedly."
+msgstr ""
+
+#: src/class-settings.php:320
+msgid "Back"
+msgstr ""
+
+#: src/class-settings.php:321
+msgid "Complete setup"
+msgstr ""
+
+#: src/class-settings.php:321
+msgid "Save and continue"
+msgstr ""
+
+#: src/class-settings.php:325
+msgid "Skip guided setup and keep the current settings"
+msgstr ""
+
+#: src/class-settings.php:682
+msgid "No evidence recorded"
+msgstr ""
+
+#: src/class-settings.php:683
+msgid "History window incomplete"
+msgstr ""
+
+#: src/class-settings.php:684 src/class-settings.php:754
+#: src/class-settings.php:768
+msgid "Missing SKU"
+msgstr ""
+
+#: src/class-settings.php:685 src/class-settings.php:755
+#: src/class-settings.php:769
+msgid "Missing price"
+msgstr ""
+
+#: src/class-settings.php:705
+msgid "The compliance report could not be created."
+msgstr ""
+
+#: src/class-settings.php:746
+msgid "Catalog evidence dashboard"
+msgstr ""
+
+#: src/class-settings.php:749
+msgid "Catalog items"
+msgstr ""
+
+#: src/class-settings.php:750
+msgid "Monitored"
+msgstr ""
+
+#: src/class-settings.php:751 src/class-settings.php:783
+#: src/class-settings.php:1199
+msgid "Complete"
+msgstr ""
+
+#: src/class-settings.php:752 src/class-settings.php:783
+#: src/class-settings.php:1199
+msgid "Incomplete"
+msgstr ""
+
+#: src/class-settings.php:753
+msgid "On sale"
+msgstr ""
+
+#: src/class-settings.php:756 src/class-settings.php:763
+msgid "Needs attention"
+msgstr ""
+
+#: src/class-settings.php:761
+msgid "Filter catalog evidence"
+msgstr ""
+
+#: src/class-settings.php:764
+msgid "All catalog items"
+msgstr ""
+
+#: src/class-settings.php:765
+msgid "Complete evidence"
+msgstr ""
+
+#: src/class-settings.php:766
+msgid "Incomplete evidence"
+msgstr ""
+
+#: src/class-settings.php:767
+msgid "Currently on sale"
+msgstr ""
+
+#: src/class-settings.php:771
+msgid "Apply filter"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "Product"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "SKU"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "Current price"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "Evidence"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "Coverage starts"
+msgstr ""
+
+#: src/class-settings.php:775
+msgid "Issues"
+msgstr ""
+
+#: src/class-settings.php:782
+msgid "Yes"
+msgstr ""
+
+#: src/class-settings.php:782
+msgid "No"
+msgstr ""
+
+#: src/class-settings.php:789
+msgid "No catalog items match this filter."
+msgstr ""
+
+#: src/class-settings.php:808
+msgid "Refresh dashboard"
+msgstr ""
+
+#: src/class-settings.php:812
+msgid "Download compliance CSV"
+msgstr ""
+
+#: src/class-settings.php:834
+msgid "Previous"
+msgstr ""
+
+#: src/class-settings.php:835
+msgid "Next"
+msgstr ""
+
+#: src/class-settings.php:861
+msgid "Store country and price-rule preset configured"
+msgstr ""
+
+#: src/class-settings.php:865
+msgid "Customer price disclosure enabled"
+msgstr ""
+
+#: src/class-settings.php:869
+msgid "Catalog evidence collection started"
+msgstr ""
+
+#: src/class-settings.php:873
+msgid "No active sale lacks a complete evidence window"
+msgstr ""
+
+#. translators: %d: number of affected sale items.
+#: src/class-settings.php:875
+#, php-format
+msgid "%d sale item(s) need attention"
+msgstr ""
+
+#: src/class-settings.php:878
+msgid "Price-list export generated in the last 48 hours"
+msgstr ""
+
+#: src/class-settings.php:880
+msgid "The most recent export attempt failed"
+msgstr ""
+
+#: src/class-settings.php:883
+msgid "Public price-list archive page published"
+msgstr ""
+
+#: src/class-settings.php:888
+msgid "Automatic change-based email alerts enabled"
+msgstr ""
+
+#: src/class-settings.php:903
+msgid "Guided compliance checklist"
+msgstr ""
+
+#. translators: 1: passed checks, 2: total checks.
+#: src/class-settings.php:904
+#, php-format
+msgid "%1$d of %2$d operational checks passed"
+msgstr ""
+
+#: src/class-settings.php:908
+msgid "Passed"
+msgstr ""
+
+#: src/class-settings.php:908
+msgid "Action needed"
+msgstr ""
+
+#: src/class-settings.php:917
+msgid "View page"
+msgstr ""
+
+#: src/class-settings.php:921
+msgid ""
+"This checklist verifies technical operation and evidence coverage. It is not "
+"legal certification."
+msgstr ""
+
+#: src/class-settings.php:935
+msgid "Run compliance check now"
+msgstr ""
+
+#: src/class-settings.php:939
+msgid "Test email recipient"
+msgstr ""
+
+#: src/class-settings.php:940
+msgid "Email address"
+msgstr ""
+
+#: src/class-settings.php:941
+msgid "Send test email"
+msgstr ""
+
+#: src/class-settings.php:944
+msgid "Last automated check:"
+msgstr ""
+
+#: src/class-settings.php:946
+msgid "Last alert email:"
+msgstr ""
+
+#: src/class-settings.php:985
+msgid "Recorded price states:"
+msgstr ""
+
+#: src/class-settings.php:986
+msgid "Plugin evidence collection age:"
+msgstr ""
+
+#: src/class-settings.php:987
+msgid "Published products missing a reference price:"
+msgstr ""
+
+#: src/class-settings.php:988
+msgid "Last successful export:"
+msgstr ""
+
+#: src/class-settings.php:988
+msgid "Not yet generated"
+msgstr ""
+
+#: src/class-settings.php:995
+msgid "Settings saved."
+msgstr ""
+
+#: src/class-settings.php:996
+msgid "Price-list files generated successfully."
+msgstr ""
+
+#: src/class-settings.php:997
+msgid "The price-list files could not be generated."
+msgstr ""
+
+#: src/class-settings.php:998
+msgid "Catalog evidence dashboard refreshed."
+msgstr ""
+
+#: src/class-settings.php:999
+msgid "The compliance check completed."
+msgstr ""
+
+#: src/class-settings.php:1000
+msgid "The test alert email was sent."
+msgstr ""
+
+#: src/class-settings.php:1001
+msgid ""
+"The test email could not be sent. Check the recipient and WordPress mail "
+"configuration."
+msgstr ""
+
+#: src/class-settings.php:1002
+msgid "PGX Price History setup completed successfully."
+msgstr ""
+
+#: src/class-settings.php:1003
+msgid "Guided setup dismissed. Your existing settings were kept."
+msgstr ""
+
+#. translators: 1: number of matched products, 2: number of imported history rows.
+#: src/class-settings.php:1005
+#, php-format
+msgid "Matched products: %1$d. Verified history rows appended: %2$d."
+msgstr ""
+
+#: src/class-settings.php:1006
+msgid "The CSV could not be imported."
+msgstr ""
+
+#: src/class-settings.php:1017
+msgid "You are not allowed to manage PGX Price History."
+msgstr ""
+
+#: src/class-settings.php:1135
+msgid "Croatia + EU price-transparency preset"
+msgstr ""
+
+#: src/class-settings.php:1139
+msgid "EU price-transparency preset"
+msgstr ""
+
+#: src/class-settings.php:1141
+msgid "International/custom price-transparency preset"
+msgstr ""
+
+#: src/class-settings.php:1191
+msgid "No exact product or variation match was found."
+msgstr ""
+
+#: src/class-settings.php:1202
+msgid "History-window status:"
+msgstr ""
+
+#: src/class-settings.php:1204
+msgid ""
+"The full configured history window cannot yet be proven. PGX Price History will not "
+"publish a lowest-price claim until coverage is complete or a verified "
+"baseline is imported."
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Effective from"
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Effective price"
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Regular price"
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Sale price"
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Currency"
+msgstr ""
+
+#: src/class-settings.php:1207
+msgid "Evidence source"
+msgstr ""
+
+#: src/class-settings.php:1212
+msgid "No evidence rows have been recorded yet."
+msgstr ""
+
+#: src/class-settings.php:1223
+msgid "Download audit CSV"
+msgstr ""
+
+#: src/class-settings.php:1235
+msgid "The requested product no longer exists."
+msgstr ""
+
+#: src/class-settings.php:1243
+msgid "The audit file could not be created."
+msgstr ""
